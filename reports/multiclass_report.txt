@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+      BENIGN       1.00      1.00      1.00     43326
+        DDoS       1.00      1.00      1.00     25603
+    PortScan       1.00      1.00      1.00     18139
+
+    accuracy                           1.00     87068
+   macro avg       1.00      1.00      1.00     87068
+weighted avg       1.00      1.00      1.00     87068
