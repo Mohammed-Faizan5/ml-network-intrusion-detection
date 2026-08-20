@@ -123,7 +123,5 @@ This project demonstrates how machine learning can be applied to network intrusi
 
 ## Author
 
-Your Full Name
-
 Mohammed Faizan Raza
 
